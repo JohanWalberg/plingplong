@@ -1354,5 +1354,80 @@
     "nearestTitle": "Closest to here",
     "awayFromView": "{distance} from here",
     "noneAnywhere": "We have no available homes matching your filters right now."
+  },
+  "door": {
+    "metaTitle": "plingplong – ring the bell",
+    "metaDescription": "A door. A doorbell. Ring it and see who answers.",
+    "tagline": "Ring the bell. Someone answers. Probably.",
+    "ring": "Ring the doorbell",
+    "ringShort": "Ring",
+    "mat": "Hello",
+    "prompt": "It is very quiet in there.",
+    "waiting": "Footsteps in the hall …",
+    "count": "{count, plural, one {You have rung # time.} other {You have rung # times.}}",
+    "homesQuestion": "Actually looking for a home?",
+    "homesLink": "See available rentals",
+    "visitors": {
+      "neighbour": {
+        "name": "The neighbour",
+        "line": "Are you the one playing the recorder at night?"
+      },
+      "deer": {
+        "name": "A deer",
+        "line": "No, I am not a moose. Everybody asks."
+      },
+      "pizza": {
+        "name": "A pizza",
+        "line": "I was meant to be delivered here. The courier gave up on the stairs."
+      },
+      "nobody": {
+        "name": "Nobody",
+        "line": "Nobody there. But someone just switched off the light."
+      },
+      "cat": {
+        "name": "The cat",
+        "line": "Meow. That means: dinner is late."
+      },
+      "ghost": {
+        "name": "A ghost",
+        "line": "Boo! Sorry, old habit. Come in, it is only a bit cold."
+      },
+      "robot": {
+        "name": "A robot",
+        "line": "DING DONG RECEIVED. PLEASE RING AGAIN."
+      },
+      "santa": {
+        "name": "Santa",
+        "line": "Not yet! Come back on Christmas Eve."
+      },
+      "dog": {
+        "name": "The dog",
+        "line": "WOOF! There is SOMEONE at the door! It is YOU!"
+      },
+      "sleepy": {
+        "name": "Someone just woken",
+        "line": "Do you know what time it is? Me neither."
+      },
+      "alien": {
+        "name": "A visitor",
+        "line": "We come in peace. Do you have wifi?"
+      },
+      "vampire": {
+        "name": "A vampire",
+        "line": "You have to invite me in. No, wait, I live here."
+      },
+      "baby": {
+        "name": "A baby",
+        "line": "Mum is not home. And I cannot really talk yet."
+      },
+      "penguin": {
+        "name": "A penguin",
+        "line": "Shut the door, you are letting the heat in."
+      },
+      "mirror": {
+        "name": "A mirror",
+        "line": "It is you. You rang your own doorbell."
+      }
+    }
   }
 }

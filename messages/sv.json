@@ -1354,5 +1354,80 @@
     "nearestTitle": "Närmast härifrån",
     "awayFromView": "{distance} härifrån",
     "noneAnywhere": "Just nu har vi inga lediga bostäder som matchar dina filter."
+  },
+  "door": {
+    "metaTitle": "plingplong – ring på",
+    "metaDescription": "En dörr. En dörrklocka. Ring på och se vem som öppnar.",
+    "tagline": "Ring på. Någon öppnar. Förmodligen.",
+    "ring": "Ring på dörrklockan",
+    "ringShort": "Ring på",
+    "mat": "Hej hej",
+    "prompt": "Det är helt tyst där inne.",
+    "waiting": "Steg i hallen …",
+    "count": "{count, plural, one {Du har ringt på # gång.} other {Du har ringt på # gånger.}}",
+    "homesQuestion": "Letar du efter en bostad på riktigt?",
+    "homesLink": "Se lediga hyresrätter",
+    "visitors": {
+      "neighbour": {
+        "name": "Grannen",
+        "line": "Är det du som spelar blockflöjt på nätterna?"
+      },
+      "deer": {
+        "name": "Ett rådjur",
+        "line": "Nej, jag är ingen älg. Alla frågar."
+      },
+      "pizza": {
+        "name": "En pizza",
+        "line": "Jag skulle levereras hit. Budet gav upp i trappan."
+      },
+      "nobody": {
+        "name": "Ingen",
+        "line": "Ingen där. Men någon har precis släckt lampan."
+      },
+      "cat": {
+        "name": "Katten",
+        "line": "Mjau. Det betyder: du är sen med maten."
+      },
+      "ghost": {
+        "name": "Ett spöke",
+        "line": "Bu! Förlåt, gammal vana. Kom in, det är lite kallt bara."
+      },
+      "robot": {
+        "name": "En robot",
+        "line": "PLING PLONG MOTTAGET. VÄNLIGEN RING IGEN."
+      },
+      "santa": {
+        "name": "Tomten",
+        "line": "Inte än! Kom tillbaka på julafton."
+      },
+      "dog": {
+        "name": "Hunden",
+        "line": "VOFF! Det är NÅGON vid dörren! Det är DU!"
+      },
+      "sleepy": {
+        "name": "Någon nyvaken",
+        "line": "Vet du vad klockan är? Inte jag heller."
+      },
+      "alien": {
+        "name": "En besökare",
+        "line": "Vi kommer i fred. Har ni wifi?"
+      },
+      "vampire": {
+        "name": "En vampyr",
+        "line": "Du måste bjuda in mig. Nej, vänta, det är ju jag som bor här."
+      },
+      "baby": {
+        "name": "En bebis",
+        "line": "Mamma är inte hemma. Och jag kan egentligen inte prata."
+      },
+      "penguin": {
+        "name": "En pingvin",
+        "line": "Stäng dörren, du släpper in värmen."
+      },
+      "mirror": {
+        "name": "En spegel",
+        "line": "Det är du. Du ringde på hos dig själv."
+      }
+    }
   }
 }
