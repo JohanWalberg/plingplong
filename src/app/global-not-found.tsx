@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
-import { Instrument_Serif, Public_Sans } from "next/font/google";
-import { LogoMark } from "@/components/ui/misc";
+import { Nunito_Sans } from "next/font/google";
 import "./globals.css";
 
-const publicSans = Public_Sans({ subsets: ["latin", "latin-ext"], weight: ["400", "600", "700"], variable: "--font-public-sans", display: "swap" });
-const instrumentSerif = Instrument_Serif({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-instrument-serif", display: "swap" });
+const nunitoSans = Nunito_Sans({ subsets: ["latin", "latin-ext"], weight: ["400", "700", "800"], variable: "--font-nunito-sans", display: "swap" });
 
-export const metadata: Metadata = { title: "Sidan finns inte · plingplong", robots: { index: false } };
+export const metadata: Metadata = { title: "Ingen hemma · plingplong", robots: { index: false } };
 
 const COPY = {
-  sv: { title: "Sidan finns inte.", body: "Adressen kan vara felstavad eller så har sidan tagits bort.", home: "Till startsidan", href: "/sv" },
-  en: { title: "This page does not exist.", body: "The address may be misspelled or the page may have been removed.", home: "Go to the homepage", href: "/en" },
+  sv: { title: "Ingen hemma.", body: "Den här adressen finns inte. Dörren finns kvar.", home: "Gå till dörren", href: "/sv" },
+  en: { title: "Nobody home.", body: "This address does not exist. The door still does.", home: "Go to the door", href: "/en" },
 } as const;
 
 /**
@@ -20,19 +18,18 @@ const COPY = {
  */
 export default function GlobalNotFound() {
   return (
-    <html lang="sv" className={`${publicSans.variable} ${instrumentSerif.variable}`}>
+    <html lang="sv" className={nunitoSans.variable}>
       <body>
-        <main id="main" className="mx-auto flex min-h-dvh max-w-2xl flex-col justify-center px-6 py-16">
-          <p className="flex items-center gap-2.5 text-ink">
-            <LogoMark />
-            <span className="text-[17px] font-[700] tracking-tight">plingplong</span>
+        <main id="main" className="flex min-h-dvh flex-col items-center justify-center bg-navy px-6 py-16 text-center text-dark-text">
+          <p className="font-serif text-[28px] leading-none text-white">
+            pling<span className="text-accent">plong</span>
           </p>
           {(["sv", "en"] as const).map((l) => (
-            <section key={l} lang={l} className="mt-10 border-t border-hairline pt-8 first-of-type:border-0">
-              <h1 className="font-serif text-h1">{COPY[l].title}</h1>
-              <p className="mt-3 text-ink-2">{COPY[l].body}</p>
-              <p className="mt-6">
-                <a href={COPY[l].href} className="font-semibold">
+            <section key={l} lang={l} className="mt-10">
+              <h1 className="font-serif text-[36px] leading-tight text-white">{COPY[l].title}</h1>
+              <p className="mt-2 text-dark-muted">{COPY[l].body}</p>
+              <p className="mt-4">
+                <a href={COPY[l].href} className="font-[700] text-dark-accent underline hover:text-white">
                   {COPY[l].home}
                 </a>
               </p>

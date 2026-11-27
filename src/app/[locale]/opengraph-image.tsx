@@ -7,6 +7,6 @@ export const contentType = OG_CONTENT_TYPE;
 
 export default async function Image({ params }: { params: Promise<{ locale: string }> }) {
   const locale = await resolveLocale(params);
-  const t = await getTranslations({ locale, namespace: "home" });
-  return ogCard({ kicker: "", title: t("title"), subtitle: t("sub"), footer: t("prop1Title") });
+  const t = await getTranslations({ locale, namespace: "door" });
+  return ogCard({ title: t("ring"), subtitle: t("tagline") });
 }

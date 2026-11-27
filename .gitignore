@@ -10,9 +10,6 @@ out/
 .env.*
 !.env.example
 
-# Uploads and local storage
-storage/
-
 # OS / editor
 .DS_Store
 .idea/
@@ -25,9 +22,6 @@ test-results/
 
 # Design prototypes (kept out of the repo by request)
 project_design/
-
-# Copied from node_modules at install time
-public/vendor/
 
 # TypeScript incremental state
 tsconfig.tsbuildinfo

@@ -93,39 +93,39 @@ export function Door() {
         {/* Balances the doorbell so the door stays centred where there is room for it. */}
         <div aria-hidden="true" className="hidden w-16 sm:block" />
         <div className="relative h-[380px] w-[230px] shrink-0 sm:h-[440px] sm:w-[270px]">
-        {/* Frame and the hallway behind the door */}
-        <div className="absolute inset-0 overflow-hidden rounded-t-[14px] border-[10px] border-b-0 border-[#f5f8fc] bg-[#03182f] [perspective:1100px]">
-          <div
-            aria-hidden="true"
-            className={`absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(255,179,26,.55),transparent_65%)] transition-opacity duration-500 motion-reduce:transition-none ${open ? "opacity-100" : "opacity-0"}`}
-          />
-          <div
-            aria-hidden="true"
-            className={`absolute inset-x-0 bottom-2 text-center text-[120px] leading-none transition-all duration-500 motion-reduce:transition-none sm:text-[140px] ${
-              open ? "translate-y-0 opacity-100 delay-200" : "translate-y-6 opacity-0"
-            }`}
-          >
-            {visitor?.face}
+          {/* Frame and the hallway behind the door */}
+          <div className="absolute inset-0 overflow-hidden rounded-t-[14px] border-[10px] border-b-0 border-[#f5f8fc] bg-[#03182f] [perspective:1100px]">
+            <div
+              aria-hidden="true"
+              className={`absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(255,179,26,.55),transparent_65%)] transition-opacity duration-500 motion-reduce:transition-none ${open ? "opacity-100" : "opacity-0"}`}
+            />
+            <div
+              aria-hidden="true"
+              className={`absolute inset-x-0 bottom-2 text-center text-[120px] leading-none transition-all duration-500 motion-reduce:transition-none sm:text-[140px] ${
+                open ? "translate-y-0 opacity-100 delay-200" : "translate-y-6 opacity-0"
+              }`}
+            >
+              {visitor?.face}
+            </div>
+
+            {/* The door itself, hinged on the left */}
+            <div
+              aria-hidden="true"
+              className={`absolute inset-0 origin-left bg-accent shadow-[inset_0_0_0_3px_rgba(5,43,85,.18)] transition-transform duration-500 ease-out motion-reduce:transition-none ${
+                open ? "[transform:rotateY(-80deg)]" : ""
+              }`}
+            >
+              <div className="absolute inset-x-5 top-5 h-[38%] rounded-md border-[3px] border-navy/20" />
+              <div className="absolute inset-x-5 bottom-5 h-[40%] rounded-md border-[3px] border-navy/20" />
+              <div className="absolute left-1/2 top-[47%] h-3 w-20 -translate-x-1/2 rounded-sm bg-navy/70" />
+              <div className="absolute right-3 top-1/2 h-5 w-5 rounded-full bg-navy shadow-[0_2px_0_rgba(0,0,0,.25)]" />
+            </div>
           </div>
 
-          {/* The door itself, hinged on the left */}
-          <div
-            aria-hidden="true"
-            className={`absolute inset-0 origin-left bg-accent shadow-[inset_0_0_0_3px_rgba(5,43,85,.18)] transition-transform duration-500 ease-out motion-reduce:transition-none ${
-              open ? "[transform:rotateY(-80deg)]" : ""
-            }`}
-          >
-            <div className="absolute inset-x-5 top-5 h-[38%] rounded-md border-[3px] border-navy/20" />
-            <div className="absolute inset-x-5 bottom-5 h-[40%] rounded-md border-[3px] border-navy/20" />
-            <div className="absolute left-1/2 top-[47%] h-3 w-20 -translate-x-1/2 rounded-sm bg-navy/70" />
-            <div className="absolute right-3 top-1/2 h-5 w-5 rounded-full bg-navy shadow-[0_2px_0_rgba(0,0,0,.25)]" />
+          {/* Doormat */}
+          <div aria-hidden="true" className="absolute -bottom-5 left-1/2 flex h-5 w-[78%] -translate-x-1/2 items-center justify-center rounded-sm bg-[#8a5a2b] text-[10px] font-[800] uppercase tracking-[0.2em] text-[#f6e3c5]">
+            {t("mat")}
           </div>
-        </div>
-
-        {/* Doormat */}
-        <div aria-hidden="true" className="absolute -bottom-5 left-1/2 flex h-5 w-[78%] -translate-x-1/2 items-center justify-center rounded-sm bg-[#8a5a2b] text-[10px] font-[800] uppercase tracking-[0.2em] text-[#f6e3c5]">
-          {t("mat")}
-        </div>
 
         </div>
 
@@ -133,8 +133,8 @@ export function Door() {
         <div className="flex w-16 shrink-0 flex-col items-center">
           <span
             aria-hidden="true"
-            className={`mb-2 whitespace-nowrap text-[13px] font-[800] uppercase tracking-wide text-accent transition-all duration-200 motion-reduce:transition-none ${
-              ringing ? "-translate-y-1 scale-110 opacity-100" : "scale-75 opacity-0"
+            className={`mb-2 whitespace-nowrap text-[13px] font-[800] uppercase tracking-wide text-accent transition-transform duration-200 motion-reduce:transition-none ${
+              ringing ? "-translate-y-1 scale-110" : "invisible scale-75"
             }`}
           >
             pling plong!
@@ -159,7 +159,7 @@ export function Door() {
         {open && visitor ? (
           <>
             <p className="text-[13px] font-[800] uppercase tracking-wide text-accent">{t(`visitors.${visitor.id}.name`)}</p>
-            <p className="mt-1 text-[20px] font-[700] leading-snug text-white">{t(`visitors.${visitor.id}.line`)}</p>
+            <p data-testid="visitor-line" className="mt-1 text-[20px] font-[700] leading-snug text-white">{t(`visitors.${visitor.id}.line`)}</p>
           </>
         ) : (
           <p className="text-[18px] text-dark-muted">{ringing ? t("waiting") : t("prompt")}</p>

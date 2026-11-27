@@ -20,10 +20,10 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const locale = await resolveLocale(params);
-  const t = await getTranslations({ locale, namespace: "home" });
+  const t = await getTranslations({ locale, namespace: "door" });
   return {
-    title: { default: "plingplong", template: "%s · plingplong" },
-    description: t("sub"),
+    title: { default: t("metaTitle"), template: "%s · plingplong" },
+    description: t("metaDescription"),
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
     openGraph: { siteName: "plingplong", type: "website", locale: locale === "sv" ? "sv_SE" : "en_GB" },
     twitter: { card: "summary_large_image" },
