@@ -57,6 +57,9 @@ const VISITORS = [
 
 type Phase = "closed" | "ringing" | "open";
 
+/** How long the door stays open before it shuts by itself. */
+const OPEN_MS = 5000;
+
 /** Two falling notes, the classic ding-dong, synthesised so no audio file is shipped. */
 function plingPlong(ctx: AudioContext) {
   const now = ctx.currentTime;
@@ -135,6 +138,8 @@ export function Door() {
     timer.current = setTimeout(() => {
       setIndex(next);
       setPhase("open");
+      // Nobody holds a door open forever. Ringing again clears this timer first.
+      timer.current = setTimeout(() => setPhase("closed"), OPEN_MS);
     }, 1000);
   }
 

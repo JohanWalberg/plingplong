@@ -37,6 +37,14 @@ test("ringing the bell opens the door on someone, and it fits a phone", async ({
   expect(serious.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);
 });
 
+test("the door shuts by itself a few seconds after it opens", async ({ page }) => {
+  await page.goto("/sv");
+  await page.getByRole("button", { name: "Ring på dörrklockan" }).click();
+  await expect(page.getByTestId("visitor-line")).toBeVisible();
+  await expect(page.getByTestId("visitor-line")).toBeHidden({ timeout: 8000 });
+  await expect(page.getByText("Det är helt tyst där inne.")).toBeVisible();
+});
+
 test("the language switch goes to the English door", async ({ page }) => {
   await page.goto("/sv");
   await page.getByRole("button", { name: "en", exact: true }).click();
