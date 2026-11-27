@@ -10,7 +10,9 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "i18n:check": "tsx scripts/check-messages.ts",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "db:migrate": "echo 'no database: nothing to migrate'",
+    "db:reference": "echo 'no database: no reference data'"
   },
   "dependencies": {
     "next": "16.3.4",
