@@ -25,3 +25,6 @@ project_design/
 
 # TypeScript incremental state
 tsconfig.tsbuildinfo
+
+# The local doorbell counter
+.data/

@@ -11,7 +11,7 @@
     "mat": "Hello",
     "prompt": "It is very quiet in there.",
     "waiting": "Footsteps in the hall …",
-    "count": "{count, plural, one {You have rung # time.} other {You have rung # times.}}",
+    "count": "{count, plural, one {# of them is yours.} other {# of them are yours.}}",
     "visitors": {
       "neighbour": {
         "name": "The neighbour",
@@ -72,8 +72,129 @@
       "mirror": {
         "name": "A mirror",
         "line": "It is you. You rang your own doorbell."
+      },
+      "grandpa": {
+        "name": "Grandpa",
+        "line": "What? I can't hear you, somebody keeps ringing the doorbell."
+      },
+      "dinosaur": {
+        "name": "A dinosaur",
+        "line": "We never went extinct. We just moved in here."
+      },
+      "unicorn": {
+        "name": "A unicorn",
+        "line": "No, you are not dreaming. Well, a little."
+      },
+      "wizard": {
+        "name": "A wizard",
+        "line": "Have you seen my hat? On my head, you say?"
+      },
+      "astronaut": {
+        "name": "An astronaut",
+        "line": "Finally! I have been locked out since 1969."
+      },
+      "clown": {
+        "name": "A clown",
+        "line": "This was the wrong door to ring."
+      },
+      "detective": {
+        "name": "A detective",
+        "line": "I knew you would come. The doorbell gave you away."
+      },
+      "snowman": {
+        "name": "A snowman",
+        "line": "Have you seen my carrot? I had it a minute ago."
+      },
+      "chef": {
+        "name": "The chef",
+        "line": "Dinner is ready in four hours. Come back then."
+      },
+      "parcel": {
+        "name": "Your parcel",
+        "line": "I have been in here the whole time. The delivery note lied."
+      },
+      "sock": {
+        "name": "The missing sock",
+        "line": "I live here now. Say hello to the washing machine."
+      },
+      "duck": {
+        "name": "A duck",
+        "line": "Quack."
+      },
+      "octopus": {
+        "name": "An octopus",
+        "line": "I would have opened sooner, but I could not find the right arm."
+      },
+      "sloth": {
+        "name": "A sloth",
+        "line": "Coming … slowly … Was it you who rang last week?"
+      },
+      "frog": {
+        "name": "A frog",
+        "line": "Do not kiss me. I like it this way."
+      },
+      "owl": {
+        "name": "An owl",
+        "line": "Who? Who? Who?"
+      },
+      "plant": {
+        "name": "The houseplant",
+        "line": "I have not been watered since March."
+      },
+      "cactus": {
+        "name": "A cactus",
+        "line": "Hug?"
+      },
+      "zombie": {
+        "name": "A zombie",
+        "line": "Braaaains … or do you have cinnamon buns?"
+      },
+      "skeleton": {
+        "name": "A skeleton",
+        "line": "I have been waiting for the plumber since 1987."
+      },
+      "king": {
+        "name": "The king",
+        "line": "We are not receiving visitors. We are in the bath."
+      },
+      "cow": {
+        "name": "A cow",
+        "line": "Moo. Wrong barn, is it?"
+      },
+      "hedgehog": {
+        "name": "A hedgehog",
+        "line": "I live under the stairs. The rent is good."
+      },
+      "dancer": {
+        "name": "Someone dancing",
+        "line": "You caught me mid-chorus. Come in!"
+      },
+      "firefighter": {
+        "name": "The fire brigade",
+        "line": "Relax. It was only the toaster."
+      },
+      "fish": {
+        "name": "A fish",
+        "line": "Blub. Somebody left the tap running."
+      },
+      "toiletPaper": {
+        "name": "The toilet roll",
+        "line": "Empty. Again."
+      },
+      "moon": {
+        "name": "The moon",
+        "line": "It is night for me too, you know."
+      },
+      "door": {
+        "name": "Another door",
+        "line": "Ring this one as well."
+      },
+      "mailbox": {
+        "name": "The letterbox",
+        "line": "No junk mail, please. That includes you."
       }
-    }
+    },
+    "total": "{count, plural, =0 {Nobody has rung yet. Be the first.} one {The doorbell has been rung # time in total.} other {The doorbell has been rung # times in total.}}"
   },
   "notFound": {
     "title": "Nobody home.",

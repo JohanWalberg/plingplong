@@ -24,8 +24,9 @@ services:
     buildCommand: corepack enable && pnpm install --frozen-lockfile --prod=false && pnpm build
     startCommand: pnpm start
     healthCheckPath: /api/health
-    # Also left over: the rental site's uploaded photos. Unused by the door,
-    # kept for the same reason as the database above.
+    # Holds the doorbell counter (/var/data/plingplong-rings.txt), so the total
+    # survives deploys. Deleting the disk resets the count to zero. The rental
+    # site's old uploads are still on it too.
     disk:
       name: uploads
       mountPath: /var/data

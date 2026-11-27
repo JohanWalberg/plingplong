@@ -11,7 +11,7 @@
     "mat": "Hej hej",
     "prompt": "Det är helt tyst där inne.",
     "waiting": "Steg i hallen …",
-    "count": "{count, plural, one {Du har ringt på # gång.} other {Du har ringt på # gånger.}}",
+    "count": "{count, plural, one {Varav # gång är din.} other {Varav # gånger är dina.}}",
     "visitors": {
       "neighbour": {
         "name": "Grannen",
@@ -72,8 +72,129 @@
       "mirror": {
         "name": "En spegel",
         "line": "Det är du. Du ringde på hos dig själv."
+      },
+      "grandpa": {
+        "name": "Farfar",
+        "line": "Va? Jag hör inget, det är någon som ringer på hela tiden."
+      },
+      "dinosaur": {
+        "name": "En dinosaurie",
+        "line": "Vi dog aldrig ut. Vi flyttade bara in här."
+      },
+      "unicorn": {
+        "name": "En enhörning",
+        "line": "Nej, du drömmer inte. Jo, lite."
+      },
+      "wizard": {
+        "name": "En trollkarl",
+        "line": "Har du sett min hatt? På huvudet, säger du?"
+      },
+      "astronaut": {
+        "name": "En astronaut",
+        "line": "Äntligen! Jag har varit utelåst sedan 1969."
+      },
+      "clown": {
+        "name": "En clown",
+        "line": "Det här var fel dörr att ringa på."
+      },
+      "detective": {
+        "name": "En detektiv",
+        "line": "Jag visste att du skulle komma. Dörrklockan avslöjade dig."
+      },
+      "snowman": {
+        "name": "En snögubbe",
+        "line": "Har du sett min morot? Jag hade den nyss."
+      },
+      "chef": {
+        "name": "Kocken",
+        "line": "Maten är klar om fyra timmar. Kom tillbaka då."
+      },
+      "parcel": {
+        "name": "Ditt paket",
+        "line": "Jag har stått här inne hela tiden. Avin ljög."
+      },
+      "sock": {
+        "name": "Den försvunna strumpan",
+        "line": "Jag bor här nu. Hälsa tvättmaskinen."
+      },
+      "duck": {
+        "name": "En anka",
+        "line": "Kvack."
+      },
+      "octopus": {
+        "name": "En bläckfisk",
+        "line": "Jag hade öppnat tidigare, men jag hittade inte rätt arm."
+      },
+      "sloth": {
+        "name": "En sengångare",
+        "line": "Jag … kommer … Var det du som ringde förra veckan?"
+      },
+      "frog": {
+        "name": "En groda",
+        "line": "Kyss mig inte. Jag trivs så här."
+      },
+      "owl": {
+        "name": "En uggla",
+        "line": "Vem? Vem? Vem?"
+      },
+      "plant": {
+        "name": "Krukväxten",
+        "line": "Jag har inte fått vatten sedan mars."
+      },
+      "cactus": {
+        "name": "En kaktus",
+        "line": "Kram?"
+      },
+      "zombie": {
+        "name": "En zombie",
+        "line": "Hjäääärnor … eller har du kanelbullar?"
+      },
+      "skeleton": {
+        "name": "Ett skelett",
+        "line": "Jag har väntat på hantverkaren sedan 1987."
+      },
+      "king": {
+        "name": "Kungen",
+        "line": "Vi tar inte emot besök. Vi ligger i badet."
+      },
+      "cow": {
+        "name": "En ko",
+        "line": "Mu. Fel ladugård, va?"
+      },
+      "hedgehog": {
+        "name": "En igelkott",
+        "line": "Jag bor under trappan. Hyran är bra."
+      },
+      "dancer": {
+        "name": "Någon som dansar",
+        "line": "Du kom mitt i refrängen. Kom in!"
+      },
+      "firefighter": {
+        "name": "Brandkåren",
+        "line": "Lugn. Det var bara brödrosten."
+      },
+      "fish": {
+        "name": "En fisk",
+        "line": "Blubb. Någon glömde stänga av kranen."
+      },
+      "toiletPaper": {
+        "name": "Toapappret",
+        "line": "Slut. Igen."
+      },
+      "moon": {
+        "name": "Månen",
+        "line": "Det är natt för mig också, faktiskt."
+      },
+      "door": {
+        "name": "En dörr till",
+        "line": "Ring på den här också."
+      },
+      "mailbox": {
+        "name": "Brevlådan",
+        "line": "Ingen reklam, tack. Inte du heller."
       }
-    }
+    },
+    "total": "{count, plural, =0 {Ingen har ringt på än. Bli först.} one {Dörrklockan har ringt # gång totalt.} other {Dörrklockan har ringt # gånger totalt.}}"
   },
   "notFound": {
     "title": "Ingen hemma.",

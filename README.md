@@ -26,6 +26,7 @@ pnpm test:e2e     # Playwright, against http://localhost:3000 (or E2E_BASE_URL)
 ## Where things are
 
 - `src/components/door/door.tsx`: the door, the bell, the sound and the visitors.
+- `src/lib/ring-count.ts`, `src/app/api/ring`: the count of every ring by everyone, kept in one file (on Render: the disk at `/var/data`; locally: `.data/`).
 - `messages/sv.json`, `messages/en.json`: every line the visitors say.
 - `render.yaml`: the deploy. A push to `main` goes live on plingplong.se.
 

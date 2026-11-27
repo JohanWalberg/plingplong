@@ -9,14 +9,25 @@ test("ringing the bell opens the door on someone, and it fits a phone", async ({
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("plingplong");
   await expect(page.getByText("Det är helt tyst där inne.")).toBeVisible();
 
+  // The shared count is there before anyone presses, and one press moves it by one.
+  const total = page.getByTestId("total-rings");
+  await expect(total).toBeVisible();
+  const before = (await page.request.get("/api/ring").then((r) => r.json())).total as number;
+
   await page.getByRole("button", { name: "Ring på dörrklockan" }).click();
-  await expect(page.getByText("Du har ringt på 1 gång.")).toBeVisible();
+  await expect(page.getByText("Varav 1 gång är din.")).toBeVisible();
+  await expect.poll(async () => (await page.request.get("/api/ring").then((r) => r.json())).total).toBe(before + 1);
+  await expect(total).toContainText("totalt");
   // Whoever opens has a name and a line; which one is random.
   await expect(page.getByTestId("visitor-line")).toBeVisible();
   await expect(page.getByTestId("visitor-line")).not.toBeEmpty();
 
   await page.getByRole("button", { name: "Ring på dörrklockan" }).click();
-  await expect(page.getByText("Du har ringt på 2 gånger.")).toBeVisible();
+  await expect(page.getByText("Varav 2 gånger är dina.")).toBeVisible();
+
+  // The door, not the door-plus-bell, sits in the middle of the screen.
+  const door = await page.getByTestId("door").boundingBox();
+  expect(Math.abs(door!.x + door!.width / 2 - PHONE.width / 2)).toBeLessThanOrEqual(1);
 
   const { scrollWidth, innerWidth } = await page.evaluate(() => ({ scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth }));
   expect(scrollWidth).toBeLessThanOrEqual(innerWidth + 1);
